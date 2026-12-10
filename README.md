@@ -433,9 +433,6 @@ file-encryption-tool/
 - `application_settings`: id, user_id, setting_name, setting_value
 
 ## Screenshots
-Add your own screenshots here after running the app (dashboard, encryption page, decryption page, history, an error message):
-
-```
 !<img width="1425" height="683" alt="dashboard" src="https://github.com/user-attachments/assets/5c7409be-7b9b-42eb-b442-5814f44b9825" />
 (screenshots/dashboard.png)
 !<img width="1425" height="683" alt="encrypt" src="https://github.com/user-attachments/assets/e6615183-62d9-4221-a0e7-4d9c075cb3f6" />
