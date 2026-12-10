@@ -436,10 +436,14 @@ file-encryption-tool/
 Add your own screenshots here after running the app (dashboard, encryption page, decryption page, history, an error message):
 
 ```
-![Dashboard](screenshots/dashboard.png)
-![Encrypt](screenshots/encrypt.png)
-![Decrypt](screenshots/decrypt.png)
-![History](screenshots/history.png)
+!<img width="1425" height="683" alt="dashboard" src="https://github.com/user-attachments/assets/5c7409be-7b9b-42eb-b442-5814f44b9825" />
+(screenshots/dashboard.png)
+!<img width="1425" height="683" alt="encrypt" src="https://github.com/user-attachments/assets/e6615183-62d9-4221-a0e7-4d9c075cb3f6" />
+(screenshots/encrypt.png)
+!<img width="1425" height="683" alt="decrypt" src="https://github.com/user-attachments/assets/fe4fc7cc-2e42-4d09-ba5f-0e0852f7141c" />
+(screenshots/decrypt.png)
+!<img width="1425" height="683" alt="history" src="https://github.com/user-attachments/assets/37775ccf-b0f4-4561-875f-62e1714b3aee" />
+(screenshots/history.png)
 ```
 
 ## How to use
